@@ -86,13 +86,50 @@ transition: transform 0.4s ease;
 .bi-arrow-right-short,
 .bi-arrow-left-short {
   transform: scaleX(1.5);
+
 }
                /* carousel images  */
+#carouselExample{
+  background-color: rgb(219, 219, 219);
+  height: 60vh;
+}
+#carouselExample .carousel-inner,
+#carouselExample .carousel-item {
+  height: 100%;
+}
+#carouselExample img {
+  height: 100%;
+  width: 55% !important;
+  object-fit: contain;
+  margin-left:auto;
+}
+/* Image zoom animation */
 
 
 
+/* Active slide par zoom-in */
+#carouselExample .carousel-item img {
+  animation: flowerZoom 10s;
+}
 
+@keyframes flowerZoom {
+  from {
+    transform: scale(1.5);
+  }
 
+  to {
+    transform: scale(1.6);
+  }
+}
+.carousel-control-prev {
+  justify-content: flex-start;
+  padding-left: 10px;
+}
+
+.carousel-control-next {
+  justify-content: flex-end;
+  padding-right: 10px;
+}
 
 
 

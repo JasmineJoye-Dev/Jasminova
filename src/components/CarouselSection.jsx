@@ -5,14 +5,14 @@ export default function CarouselSection() {
     <>
    <div id="carouselExample" className="carousel slide">
   <div className="carousel-inner">
-    <div className="carousel-item active">
-      <img src="https://fiorello.qodeinteractive.com/wp-content/uploads/2018/04/shop-14-img.jpg" className="d-block w-100" alt="..."/>
+    <div className="carousel-item active mt-5">
+      <img src="img1.png" className="d-block w-100" alt="..."/>
     </div>
-    <div className="carousel-item">
-      <img src="https://fiorello.qodeinteractive.com/wp-content/uploads/2018/05/shop-4-img.jpg" className="d-block w-100" alt="..."/>
+    <div className="carousel-item mt-5">
+      <img src="img2.png" className="d-block w-100" alt="..."/>
     </div>
-    <div className="carousel-item">
-      <img src="https://fiorello.qodeinteractive.com/wp-content/uploads/2018/04/shop-13-img.jpg" className="d-block w-100" alt="..."/>
+    <div className="carousel-item mt-5">
+      <img src="img3.png" className="d-block w-100" alt="..."/>
     </div>
   </div>
   <button className="carousel-control-prev carousel-dark" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
