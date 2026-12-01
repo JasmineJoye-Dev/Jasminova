@@ -4,7 +4,7 @@ export default function CarouselSection() {
   return (
     <>
    <div id="carouselExample" className="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" >
-    <div className="carousel-indicators d-lg-none">
+    <div className="carousel-indicators d-lg-none ">
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" className="active" aria-current="true" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
@@ -20,14 +20,21 @@ export default function CarouselSection() {
       <img src="img3.png" className="d-block w-100" alt="..."/>
     </div>
   </div>
-  <button className="carousel-control-prev carousel-dark" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+  <div className="slides-btn">
+  <div className="carousel-indicators d-lg-none ">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" className="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <button className="carousel-control-prev carousel-dark " type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
    <i className="bi bi-arrow-left fs-3"></i>
     <span className="visually-hidden">Previous</span>
   </button>
-  <button className="carousel-control-next carousel-dark" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+  <button className="carousel-control-next carousel-dark " type="button" data-bs-target="#carouselExample" data-bs-slide="next">
 <i className="bi bi-arrow-right fs-3"></i>
     <span className="visually-hidden">Next</span>
   </button>
+  </div>
 </div>
 
 </>
