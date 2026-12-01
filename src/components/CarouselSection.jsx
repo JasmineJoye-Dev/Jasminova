@@ -26,11 +26,11 @@ export default function CarouselSection() {
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
   </div>
-  <button className="carousel-control-prev carousel-dark " type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+  <button className="carousel-control-prev carousel-dark" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
    <i className="bi bi-arrow-left fs-3"></i>
     <span className="visually-hidden">Previous</span>
   </button>
-  <button className="carousel-control-next carousel-dark " type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+  <button className="carousel-control-next carousel-dark" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
 <i className="bi bi-arrow-right fs-3"></i>
     <span className="visually-hidden">Next</span>
   </button>
