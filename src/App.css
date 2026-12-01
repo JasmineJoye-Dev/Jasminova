@@ -134,7 +134,12 @@ transition: transform 0.4s ease;
  border-radius: 50% !important;
  height: 10px !important;
  width: 10px !important;
+ background-color:black !important;
  
+}
+.carousel-indicators button.active{
+width: 12px !important;
+height: 12px !important;
 }
 /* responsive carousel slider icon */
 @media (max-width: 991px){
@@ -146,6 +151,7 @@ transition: transform 0.4s ease;
   }
 
 }
+
 
 
 
