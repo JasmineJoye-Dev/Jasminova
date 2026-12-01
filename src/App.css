@@ -83,8 +83,8 @@ transition: transform 0.4s ease;
 }
 
                 /* previous next arrow */
-.bi-arrow-right-short,
-.bi-arrow-left-short {
+.bi-arrow-left,
+.bi-arrow-right {
   transform: scaleX(1.5);
 
 }
@@ -109,16 +109,16 @@ transition: transform 0.4s ease;
 
 /* Active slide par zoom-in */
 #carouselExample .carousel-item img {
-  animation: flowerZoom 10s;
+  animation: flowerZoom 7s ease infinite;
 }
 
 @keyframes flowerZoom {
   from {
-    transform: scale(1.5);
+    transform: scale(1.6);
   }
 
   to {
-    transform: scale(1.6);
+    transform: scale(1.9);
   }
 }
 .carousel-control-prev {
@@ -130,7 +130,11 @@ transition: transform 0.4s ease;
   justify-content: flex-end;
   padding-right: 10px;
 }
-
+.carousel-indicators button {
+ border-radius: 50% !important;
+ height: 10px !important;
+ width: 10px !important;
+}
 
 
 
