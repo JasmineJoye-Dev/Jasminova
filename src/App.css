@@ -39,7 +39,8 @@
   font-size: 20px;
 }
 
-.jasmi {
+.jasmi,
+.carousel-flower {
   color: rgb(170, 74, 110);
 }
 
@@ -149,10 +150,12 @@ height: 12px !important;
   .carousel-control-next{
     display:none;
   }
-
 }
 
-
+/* carousel text */
+.carousel-parabody{
+  
+}
 
 
 
