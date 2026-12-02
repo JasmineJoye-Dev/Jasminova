@@ -98,7 +98,10 @@
 #carouselExample {
   background-color: rgb(219, 219, 219);
   height: 60vh;
-  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
 }
 
 #carouselExample .carousel-inner,
