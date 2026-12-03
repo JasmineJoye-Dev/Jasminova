@@ -3,15 +3,15 @@ import React from 'react'
 export default function CarouselSection() {
   return (
     <>
-      <div id="carouselExample" className="carousel carousel-fade d-flex align-item-center justify-content-center"  data-bs-ride="carousel" data-bs-interval="3000" >
+      <div id="carouselExample" className="carousel carousel-fade "  data-bs-ride="carousel" data-bs-interval="3000" >
         <div className="carousel-indicators d-lg-none ">
           <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" className="active" aria-current="true" aria-label="Slide 1"></button>
           <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
           <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
         </div>
         <div className="carousel-para">
-          <h1 className='carousel-text'>Send <span className="carousel-flower">flowers</span> like you mean it.</h1>
-          <p className="carousel-paragraph">Where flowers are our inspiration to create lasting memories. whatever the occasion, our flowers will make it special cursus a sit amet mauris.</p>
+          <h1 className='carousel-text'>A little <span className="carousel-flower">love</span>, in bloom.</h1>
+          <p className="carousel-paragraph">Beautiful flowers, thoughtfully arranged to make ordinary moments feel special. Share a little happiness with every bloom.</p>
        </div>
         <div className="carousel-inner">
           <div className="carousel-item mt-5 active">

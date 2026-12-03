@@ -52,7 +52,7 @@
 }
 
 .nav-item {
-  font-family: "IBM Plex Mono", monospace;
+  font-family: "Nunito", sans-serif;
   font-size: 15px;
   letter-spacing: 2px;
 }
@@ -94,9 +94,11 @@
 
 #carouselExample {
   background-color: rgb(219, 219, 219);
-  height: 60vh;
+  height: 70vh;
   position: relative;
   overflow: hidden;
+  display: flex;
+  align-items: center;
 }
 
 #carouselExample .carousel-inner,
@@ -106,53 +108,52 @@
 
 #carouselExample .carousel-item {
   position: relative;
-  overflow: hidden;
 }
 
 /* IMAGE POSITION */
 
 #carouselExample .carousel-item img {
- position: absolute;
+  position: absolute;
   width: 750px;
   height: 100%;
   max-width: none;
   object-fit: contain;
-  left: 300px;
+  left: 150px;
   top: 0;
   flex-shrink: 0;
-  animation: flowerZoom 7s ease infinite;
+  z-index: 1;
+  animation: flowerZoom 30s ease infinite;
 }
 
 /* IMAGE ZOOM */
 
 @keyframes flowerZoom {
   from {
-    transform: scale(1.6);
+    transform: scale(1.5);
   }
 
   to {
-    transform: scale(1.9);
+    transform: scale(2.5);
   }
 }
 
 /* TEXT POSITION */
-
-.carousel-text {
+.carousel-para {
+  font-family: "Nunito", sans-serif;
   position: absolute;
-  z-index: 2;
-  left: 10%;
-  top: 30%;
-  /* transform: translateY(-50%); */
-  width: 350px;
+  left: clamp(30px, 10vw, 150px);
+  right: clamp(20px, 5vw, 80px);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: clamp(250px, 28vw, 350px);
+  padding: 10px;
 }
 
+.carousel-text,
 .carousel-paragraph {
-  position: absolute;
-  z-index: 2;
-  left: 10%;
-  top: 50%;
-  /* transform: translateY(-50%); */
-  width: 350px;
+  position: relative;
+  z-index: 3;
 }
 
 /* CAROUSEL ARROWS */
@@ -184,6 +185,14 @@
 .carousel-indicators button.active {
   width: 12px !important;
   height: 12px !important;
+}
+
+@media screen and (max-width: 991px) {
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    display: none !important;
+  }
 }
 
 
