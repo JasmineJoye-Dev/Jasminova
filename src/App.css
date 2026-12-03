@@ -117,7 +117,7 @@
   height: 100%;
   max-width: none;
   object-fit: contain;
-  left: 100px;
+  left: 300px;
   top: 0;
   flex-shrink: 0;
   animation: flowerZoom 7s ease infinite;
@@ -141,20 +141,25 @@
   position: absolute;
   z-index: 2;
   left: 10%;
-  top: 50%;
-  transform: translateY(-50%);
+  top: 30%;
+  /* transform: translateY(-50%); */
   width: 350px;
 }
 
 .carousel-paragraph {
-  width: 300px;
+  position: absolute;
+  z-index: 2;
+  left: 10%;
+  top: 50%;
+  /* transform: translateY(-50%); */
+  width: 350px;
 }
 
 /* CAROUSEL ARROWS */
 
 .bi-arrow-left,
 .bi-arrow-right {
-  transform: scaleX(1.5);
+  transform: scalex(1.9);
 }
 
 .carousel-control-prev {
@@ -181,17 +186,7 @@
   height: 12px !important;
 }
 
-/* SMALL SCREEN */
 
-@media (max-width: 991px) {
-
-  .bi-arrow-right,
-  .bi-arrow-left,
-  .carousel-control-prev,
-  .carousel-control-next {
-    display: none;
-  }
-}
 
 
 
