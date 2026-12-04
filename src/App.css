@@ -122,18 +122,38 @@
   top: 0;
   flex-shrink: 0;
   z-index: 1;
-  animation: flowerZoom 30s ease infinite;
 }
-
-/* IMAGE ZOOM */
-
-@keyframes flowerZoom {
-  from {
+.flower-1 img{
+    animation: flower1 10s ease infinite;
+}
+.flower-2 img{
+    animation: flower2 10s ease infinite;
+}
+.flower-3 img{
+    animation: flower3 10s ease infinite;
+}
+@keyframes flower1 {
+  from{
     transform: scale(1.5);
-  }
+  } to{
+    transform: scale(1.7);
 
-  to {
+  }
+}
+@keyframes flower2 {
+  from{
     transform: scale(2.5);
+  } to{
+    transform: scale(2);
+
+  }
+}
+@keyframes flower3 {
+  from{
+    transform: scale(1);
+  } to{
+    transform: scale(1.4);
+
   }
 }
 

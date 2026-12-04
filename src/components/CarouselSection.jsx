@@ -14,13 +14,13 @@ export default function CarouselSection() {
           <p className="carousel-paragraph">Beautiful flowers, thoughtfully arranged to make ordinary moments feel special. Share a little happiness with every bloom.</p>
        </div>
         <div className="carousel-inner">
-          <div className="carousel-item mt-5 active">
+          <div className="carousel-item mt-5 flower-1 active">
             <img src="img1.png" className="d-block w-100" alt="..." />
           </div>
-          <div className="carousel-item mt-5">
+          <div className="carousel-item mt-5 flower-2">
             <img src="img2.png" className="d-block w-100" alt="..." />
           </div>
-          <div className="carousel-item mt-5">
+          <div className="carousel-item mt-5 flower-3">
             <img src="img3.png" className="d-block w-100" alt="..." />
           </div>
         </div>
