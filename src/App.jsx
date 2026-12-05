@@ -1,13 +1,14 @@
-import { useState } from 'react'
+import React, { Component } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
 import CarouselSection from './components/CarouselSection'
 import Flowerrr from './components/Flowerrr'
 
-function App() {
+export default class App extends Component {
   ApiKey=import.meta.env.VITE_FLOWER_API;
-  return (
-<>
+  render() {
+    return (
+     <>
 <Navbar title={
   <>
   <span className="jasmi">JASMI</span>
@@ -17,7 +18,6 @@ function App() {
 <CarouselSection/>
 <Flowerrr ApiKey={this.ApiKey}/>
 </>
-  )
+    )
+  }
 }
-
-export default App
