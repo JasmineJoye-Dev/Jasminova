@@ -19,7 +19,7 @@ function FlowerItems(props) {
 
                     <small>By {!author ? "Unknown" : author} on {new Date(date).toGMTString()}</small>
                 </div>
-                <a href={newsUrl} target='_blank' className="btn btn-sm btn-dark">Read more</a>
+                {/* <a href={newsUrl} target='_blank' className="btn btn-sm btn-dark">Read more</a> */}
             </div>
         </div>
     )
