@@ -5,6 +5,7 @@ import CarouselSection from './components/CarouselSection'
 import Flowerrr from './components/Flowerrr'
 
 function App() {
+  ApiKey=import.meta.env.VITE_FLOWER_API;
   return (
 <>
 <Navbar title={
@@ -14,7 +15,7 @@ function App() {
     </>
 }/>
 <CarouselSection/>
-<Flowerrr/>
+<Flowerrr ApiKey={this.ApiKey}/>
 </>
   )
 }
