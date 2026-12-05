@@ -83,49 +83,8 @@
                 "meta": {
                     "last_modified": "2021-06-08T03:46:38.190Z"
                 }
-            },
-             {
-                "id": "609e210aca233f0aecfa7112",
-                "author": "(Michx.) Salisb.",
-                "common_name": "White Trillium",
-                "slug": "609e210aca233f0aecfa7112",
-                "scientific_name": "Trillium grandiflorum",
-                "status": "ACCEPTED",
-                "rank": "SPECIES",
-                "family": "Melanthiaceae",
-                "genus": "Trillium",
-                "genus_id": "609cccc6b0f222c82c620212",
-                "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102823/original.jpg",
-                "links": {
-                    "self": "/v1/species/609e210aca233f0aecfa7112",
-                    "genus": "/v1/species/609cccc6b0f222c82c620212",
-                    "plant": "/v1/plants/609e210aca233f0aecfa7112"
-                },
-                "meta": {
-                    "last_modified": "2021-06-08T05:33:00.948Z"
-                }
-            },
-             {
-                "id": "609e210bca233f0aecfa7117",
-                "author": "Riddell",
-                "common_name": "Snow Trillium",
-                "slug": "609e210bca233f0aecfa7117",
-                "scientific_name": "Trillium nivale",
-                "status": "ACCEPTED",
-                "rank": "SPECIES",
-                "family": "Melanthiaceae",
-                "genus": "Trillium",
-                "genus_id": "609cccc6b0f222c82c620212",
-                "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710414/original.jpg",
-                "links": {
-                    "self": "/v1/species/609e210bca233f0aecfa7117",
-                    "genus": "/v1/species/609cccc6b0f222c82c620212",
-                    "plant": "/v1/plants/609e210bca233f0aecfa7117"
-                },
-                "meta": {
-                    "last_modified": "2021-06-08T05:33:05.661Z"
-                }
             }
+           
         ],
         "self": "/v1/plants?q=snow%20white",
         "first": "/v1/plants?q=snow%20white&page=1",
