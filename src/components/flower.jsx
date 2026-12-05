@@ -1,4 +1,6 @@
 import React from 'react'
+import FlowerItems from './FlowerItems'
+import InfiniteScroll from "react-infinite-scroll-component";
 
 function flower() {
     return (
@@ -9,7 +11,7 @@ function flower() {
                 <div className='row mx-3'>
                     {this.state.article.map((element) => {
                         return <div className="col-md-4 my-3" key={element.url}>
-                            <NewsItems title={element.title ? element.title.slice(0, 45) : ""} description={element.description ? element.description.slice(0, 100) : ""} imageUrl={element.urlToImage} newsUrl={element.url} author={element.author} date={element.publishedAt} source={element.source.name} />
+                            <FlowerItems title={element.title ? element.title.slice(0, 45) : ""} description={element.description ? element.description.slice(0, 100) : ""} imageUrl={element.urlToImage} newsUrl={element.url} author={element.author} date={element.publishedAt} source={element.source.name} />
                         </div>
                     })}
                 </div>

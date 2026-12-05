@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
 import CarouselSection from './components/CarouselSection'
+import Flower from './components/Flower'
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
     </>
 }/>
 <CarouselSection/>
+<Flower/>
 </>
   )
 }
