@@ -6,10 +6,10 @@ function FlowerItems(props) {
     return (
         <div className="card" >
             <div style={{ display: ' flex', justifyContent: ' flex-end', position: 'absolute', right: ' 0px' }}>
-                <span className=" badge rounded-pill bg-danger" >
-                    {source}
+                {/* <span className=" badge rounded-pill bg-danger" > */}
+                    {/* {source}
                     {/* <span class="visually-hidden">unread messages</span> */}
-                </span>
+                {/* </span>  */}
             </div>
             <img src={!imageUrl ? "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/23/2901d7ea-5f80-4213-bfea-a724aa6a89d2/thumbnail/1200x630/b6fa651cc74fd33e7b42d2ab7f4cc247/gettyimages-2224252659.jpg" : imageUrl} className="card-img-top" alt="..." />
             <div className="card-body">
