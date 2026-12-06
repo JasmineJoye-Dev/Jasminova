@@ -9,7 +9,7 @@ export default class Flowerrr extends Component {
         this.state = {
             article: [],
             loading: true,
-            // page: 1,
+            page: 1,
             totalResults: 0
         }
         // document.title = `${this.FirstLetterCapitalize(this.props.category)} - NewsApp`;
