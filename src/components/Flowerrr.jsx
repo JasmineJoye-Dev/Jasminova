@@ -1,6 +1,7 @@
-import React, { Component } from 'react'
+import React, { Component,} from 'react'
 import FlowerItems from './FlowerItems'
 // import InfiniteScroll from "react-infinite-scroll-component";
+
 
 export default class Flowerrr extends Component {
     constructor(props) {
@@ -15,7 +16,7 @@ export default class Flowerrr extends Component {
 
     }
     async componentDidMount() {
-       let url = `https://api.floracodex.com/v1/plants?key=${this.props.ApiKey}&q=snow+white`
+       let url = `https://kolzsticks.github.io/Free-Ecommerce-Products-Api/main/products.json`
         let data = await fetch(url);
         let response = await data.json()
         console.log(response.data)
@@ -30,7 +31,7 @@ export default class Flowerrr extends Component {
                  <div className='row mx-3'>
                     {this.state.article.map((element) => {
                         return <div className="col-md-4 my-3" key={element.id}>
-                            <FlowerItems imageUrl={element.image_url} author={element.author} source={element.scientific_name} />
+                            <FlowerItems imageUrl={element.image} author={element.author} source={element.name} />
                             {/* // newsUrl={element.url} author={element.author} date={element.publishedAt} source={element.source.name} />  */}
                         </div>
                  })}
