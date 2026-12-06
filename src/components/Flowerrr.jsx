@@ -19,8 +19,8 @@ export default class Flowerrr extends Component {
        let url = `https://kolzsticks.github.io/Free-Ecommerce-Products-Api/main/products.json`
         let data = await fetch(url);
         let response = await data.json()
-        console.log(response.data)
-        this.setState({ article: response.data, totalResults: response.meta.total, loading: false })
+        // console.log(response.length)
+        this.setState({ article: response, totalResults: this.state.article.length, loading: false })
     }
     render() {
         return (
@@ -31,7 +31,7 @@ export default class Flowerrr extends Component {
                  <div className='row mx-3'>
                     {this.state.article.map((element) => {
                         return <div className="col-md-4 my-3" key={element.id}>
-                            <FlowerItems imageUrl={element.image} author={element.author} source={element.name} />
+                            <FlowerItems imageUrl={element.image} source={element.name} />
                             {/* // newsUrl={element.url} author={element.author} date={element.publishedAt} source={element.source.name} />  */}
                         </div>
                  })}

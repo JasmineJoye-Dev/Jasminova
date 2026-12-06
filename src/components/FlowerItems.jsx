@@ -2,7 +2,7 @@ import React from 'react'
 
 function FlowerItems(props) {
     
-    let { imageUrl, author, date, source } = props
+    let { imageUrl, source } = props
     return (
         <div className="card" >
             <div style={{ display: ' flex', justifyContent: ' flex-end', position: 'absolute', right: ' 0px' }}>
@@ -17,7 +17,7 @@ function FlowerItems(props) {
                 {/* <p className="card-text">{!description ? "Supporters of the tax say many billionaires threatening to leave the state will not go" : description}</p> */}
                 <div className='text-muted my-3'>
 
-                    <small>By {!author ? "Unknown" : author} on {new Date(date).toGMTString()}</small>
+                    {/* <small>By {!author ? "Unknown" : author} on {new Date(date).toGMTString()}</small> */}
                 </div>
                 {/* <a href={newsUrl} target='_blank' className="btn btn-sm btn-dark">Read more</a> */}
             </div>
